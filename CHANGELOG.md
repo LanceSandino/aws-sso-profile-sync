@@ -14,7 +14,7 @@ Security release. Upgrade from any earlier version; the CLI's commands, profile 
 ### Improved
 
 - Go modules are updated, including the AWS SDK for Go v2 1.49.1 (`credentials` 1.21.9, `sso` 1.39.9, `ssooidc` 1.44.9), Smithy Go 1.29.0 and `golang.org/x/sys` 0.51.0. Their license texts are unchanged. Integration tests use Testcontainers-Go 0.45.0.
-- `golang.org/x/net` is at 0.64.0, which fixes GO-2026-7051 in the test-only dependency graph.
+- `golang.org/x/crypto` is updated to 0.60.0 (a test-only dependency). `golang.org/x/net`, affected by GO-2026-7051, is not part of the module's build or test dependencies.
 
 ## [2.1.2] — 2026-11-25
 
