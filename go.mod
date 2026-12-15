@@ -4,13 +4,13 @@ go 1.26.0
 
 require (
 	github.com/aws/aws-sdk-go-v2 v1.49.1
-	github.com/aws/aws-sdk-go-v2/credentials v1.21.9
-	github.com/aws/aws-sdk-go-v2/service/identitystore v1.50.5
-	github.com/aws/aws-sdk-go-v2/service/sso v1.39.9
-	github.com/aws/aws-sdk-go-v2/service/ssoadmin v1.53.4
-	github.com/aws/aws-sdk-go-v2/service/ssooidc v1.44.9
-	github.com/moby/moby/api v1.57.0
-	github.com/moby/moby/client v0.6.3
+	github.com/aws/aws-sdk-go-v2/credentials v1.21.11
+	github.com/aws/aws-sdk-go-v2/service/identitystore v1.51.1
+	github.com/aws/aws-sdk-go-v2/service/sso v1.40.0
+	github.com/aws/aws-sdk-go-v2/service/ssoadmin v1.54.0
+	github.com/aws/aws-sdk-go-v2/service/ssooidc v1.45.0
+	github.com/moby/moby/api v1.57.1
+	github.com/moby/moby/client v0.6.4
 	github.com/testcontainers/testcontainers-go v0.45.0
 	golang.org/x/sys v0.51.0
 	gopkg.in/ini.v1 v1.68.0
