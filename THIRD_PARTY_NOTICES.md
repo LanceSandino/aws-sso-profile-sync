@@ -10,13 +10,13 @@ not replace upstream license terms.
 
 | Module | Version | License |
 | --- | --- | --- |
-| `github.com/aws/aws-sdk-go-v2` | `v1.49.1` | Apache-2.0 |
-| `github.com/aws/aws-sdk-go-v2/credentials` | `v1.21.9` | Apache-2.0 |
-| `github.com/aws/aws-sdk-go-v2/internal/configsources` | `v1.5.16` | Apache-2.0 |
-| `github.com/aws/aws-sdk-go-v2/internal/endpoints/v2` | `v2.8.16` | Apache-2.0 |
-| `github.com/aws/aws-sdk-go-v2/service/sso` | `v1.39.9` | Apache-2.0 |
-| `github.com/aws/aws-sdk-go-v2/service/ssooidc` | `v1.44.9` | Apache-2.0 |
-| `github.com/aws/smithy-go` | `v1.29.0` | Apache-2.0 |
+| `github.com/aws/aws-sdk-go-v2` | `v1.51.0` | Apache-2.0 |
+| `github.com/aws/aws-sdk-go-v2/credentials` | `v1.22.1` | Apache-2.0 |
+| `github.com/aws/aws-sdk-go-v2/internal/configsources` | `v1.5.18` | Apache-2.0 |
+| `github.com/aws/aws-sdk-go-v2/internal/endpoints/v2` | `v2.8.18` | Apache-2.0 |
+| `github.com/aws/aws-sdk-go-v2/service/sso` | `v1.41.1` | Apache-2.0 |
+| `github.com/aws/aws-sdk-go-v2/service/ssooidc` | `v1.46.1` | Apache-2.0 |
+| `github.com/aws/smithy-go` | `v1.31.0` | Apache-2.0 |
 | `golang.org/x/sys` | `v0.51.0` | BSD-3-Clause |
 
 AWS SDK modules are available from https://github.com/aws/aws-sdk-go-v2;
@@ -25,7 +25,7 @@ attribution NOTICE files are retained verbatim in the project `NOTICE`.
 The following distinct license texts are copied verbatim from the pinned modules;
 identical copies are grouped.
 
-### `github.com/aws/aws-sdk-go-v2 v1.49.1`, `github.com/aws/aws-sdk-go-v2/credentials v1.21.9`, `github.com/aws/aws-sdk-go-v2/internal/configsources v1.5.16`, `github.com/aws/aws-sdk-go-v2/internal/endpoints/v2 v2.8.16`, `github.com/aws/aws-sdk-go-v2/service/sso v1.39.9`, `github.com/aws/aws-sdk-go-v2/service/ssooidc v1.44.9`
+### `github.com/aws/aws-sdk-go-v2 v1.51.0`, `github.com/aws/aws-sdk-go-v2/credentials v1.22.1`, `github.com/aws/aws-sdk-go-v2/internal/configsources v1.5.18`, `github.com/aws/aws-sdk-go-v2/internal/endpoints/v2 v2.8.18`, `github.com/aws/aws-sdk-go-v2/service/sso v1.41.1`, `github.com/aws/aws-sdk-go-v2/service/ssooidc v1.46.1`
 
 ```text
 
@@ -233,7 +233,7 @@ identical copies are grouped.
 
 ```
 
-### `github.com/aws/smithy-go v1.29.0`
+### `github.com/aws/smithy-go v1.31.0`
 
 ```text
 
