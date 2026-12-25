@@ -3,12 +3,12 @@ module github.com/LanceSandino/aws-sso-profile-sync/v2
 go 1.26.0
 
 require (
-	github.com/aws/aws-sdk-go-v2 v1.51.0
-	github.com/aws/aws-sdk-go-v2/credentials v1.22.1
-	github.com/aws/aws-sdk-go-v2/service/identitystore v1.52.1
-	github.com/aws/aws-sdk-go-v2/service/sso v1.41.1
-	github.com/aws/aws-sdk-go-v2/service/ssoadmin v1.55.1
-	github.com/aws/aws-sdk-go-v2/service/ssooidc v1.46.1
+	github.com/aws/aws-sdk-go-v2 v1.51.2
+	github.com/aws/aws-sdk-go-v2/credentials v1.22.3
+	github.com/aws/aws-sdk-go-v2/service/identitystore v1.52.3
+	github.com/aws/aws-sdk-go-v2/service/sso v1.41.3
+	github.com/aws/aws-sdk-go-v2/service/ssoadmin v1.56.1
+	github.com/aws/aws-sdk-go-v2/service/ssooidc v1.46.3
 	github.com/moby/moby/api v1.57.1
 	github.com/moby/moby/client v0.6.4
 	github.com/testcontainers/testcontainers-go v0.45.0
@@ -20,9 +20,9 @@ require (
 	dario.cat/mergo v1.0.2 // indirect
 	github.com/Azure/go-ansiterm v0.0.0-20261013165250-51075c6ea6bc // indirect
 	github.com/Microsoft/go-winio v0.6.4 // indirect
-	github.com/aws/aws-sdk-go-v2/internal/configsources v1.5.18 // indirect
-	github.com/aws/aws-sdk-go-v2/internal/endpoints/v2 v2.8.18 // indirect
-	github.com/aws/smithy-go v1.31.0 // indirect
+	github.com/aws/aws-sdk-go-v2/internal/configsources v1.5.20 // indirect
+	github.com/aws/aws-sdk-go-v2/internal/endpoints/v2 v2.8.20 // indirect
+	github.com/aws/smithy-go v1.32.0 // indirect
 	github.com/cenkalti/backoff/v4 v4.3.0 // indirect
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
 	github.com/containerd/errdefs v1.0.0 // indirect
